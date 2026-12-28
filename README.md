@@ -35,6 +35,10 @@
   <img src="https://raw.githubusercontent.com/BertrandOscarSaputra/BertrandOscarSaputra/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
 </div>
 
+<a href="https://bertrandoscarsaputra.github.io/arcade-fighter/" target="_blank">
+  <img src="https://img.shields.io/static/v1?message=PLAY+ARCADE+FIGHTER&logo=gamepad&label=INSERT+COIN&color=1a1b26&labelColor=7aa2f7&logoColor=7aa2f7&style=for-the-badge" height="38" alt="Play Arcade Fighter" />
+</a>
+
 <div align="right">
   <img height="45" src="./assets/border-bottom-right.gif" alt="bottom right border" />
 </div>
