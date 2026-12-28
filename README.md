@@ -2,10 +2,7 @@
 
 ###
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/BertrandOscarSaputra/BertrandOscarSaputra/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/BertrandOscarSaputra/BertrandOscarSaputra/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+[![BertrandOscarSaputra's GitHub Stats](https://www.githubstats.tech/api/card?username=BertrandOscarSaputra&theme=tokyo-night-storm&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1)](https://www.githubstats.tech)
 
 ###
 
@@ -43,7 +40,5 @@
 ###
 
 <br clear="both">
-
-<img data-importer="snake" src="https://raw.githubusercontent.com/BertrandOscarSaputra/BertrandOscarSaputra/snake-output/snake.svg" alt="Snake animation" />
 
 ###
