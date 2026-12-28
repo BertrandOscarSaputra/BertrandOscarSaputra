@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="128" viewBox="0 0 840 128">
+  <defs>
+    <pattern id="lcd" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="rgba(15,56,15,0.12)" />
+    </pattern>
+  </defs>
+
+  
+  <rect x="2" y="2" width="836" height="124" rx="10" fill="#595d62" stroke="#2c2f33" stroke-width="3" />
+  
+  <line x1="20" y1="14" x2="210" y2="14" stroke="#8b1e4b" stroke-width="2" />
+  <line x1="20" y1="20" x2="210" y2="20" stroke="#2e3b8e" stroke-width="2" />
+  <text x="225" y="21" font-family="Courier New, monospace" font-size="11" font-weight="bold" fill="#d0d3d4" letter-spacing="1">
+    DOT MATRIX WITH STEREO SOUND
+  </text>
+  <line x1="455" y1="14" x2="820" y2="14" stroke="#8b1e4b" stroke-width="2" />
+  <line x1="455" y1="20" x2="820" y2="20" stroke="#2e3b8e" stroke-width="2" />
+
+  
+  <circle cx="34" cy="70" r="6" fill="#ff2a2a" />
+  <text x="16" y="88" font-family="Courier New, monospace" font-size="9" font-weight="bold" fill="#d0d3d4">BATTERY</text>
+
+  
+  <rect x="74" y="34" width="732" height="76" rx="4" fill="#9bbc0f" stroke="#0f380f" stroke-width="3" />
+  <text x="440" y="74" text-anchor="middle" font-family="Courier New, monospace" font-size="28" font-weight="bold" fill="#0f380f" letter-spacing="3">
+    BERTRAND OSCAR SAPUTRA
+  </text>
+  <text x="440" y="96" text-anchor="middle" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="#306230" letter-spacing="2">
+    PRESS START • INDONESIA [IDN] • V2.6
+  </text>
+  <rect x="74" y="34" width="732" height="76" rx="4" fill="url(#lcd)" />
+</svg>

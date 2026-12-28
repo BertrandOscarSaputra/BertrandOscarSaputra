@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="185" viewBox="0 0 760 185">
+  <defs>
+    <pattern id="lcd" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="rgba(15,56,15,0.10)" />
+    </pattern>
+  </defs>
+
+  
+  <rect x="2" y="2" width="756" height="181" rx="4" fill="#9bbc0f" stroke="#0f380f" stroke-width="4" />
+  
+  <rect x="10" y="10" width="740" height="165" rx="2" fill="none" stroke="#306230" stroke-width="2" />
+
+  
+  <rect x="10" y="10" width="740" height="26" fill="#0f380f" />
+  <text x="24" y="28" font-family="Courier New, monospace" font-size="13" font-weight="bold" fill="#9bbc0f">
+    ▶ SYSTEM_INFO.GB — [ONLINE]
+  </text>
+
+  
+  <g font-family="Courier New, monospace" font-size="14" font-weight="bold">
+    <text x="28" y="64" fill="#306230">USER</text>
+    <text x="145" y="64" fill="#306230">::</text>
+    <text x="175" y="64" fill="#0f380f">Bertrand Oscar Saputra</text>
+
+    <text x="28" y="90" fill="#306230">LOC</text>
+    <text x="145" y="90" fill="#306230">::</text>
+    <text x="175" y="90" fill="#0f380f">Indonesia [UTC+7]</text>
+
+    <text x="28" y="116" fill="#306230">CLASS</text>
+    <text x="145" y="116" fill="#306230">::</text>
+    <text x="175" y="116" fill="#0f380f">Aspiring Software Engineer</text>
+
+    <text x="28" y="142" fill="#306230">STACK</text>
+    <text x="145" y="142" fill="#306230">::</text>
+    <text x="175" y="142" fill="#0f380f">Rust / Python / TypeScript / React / Next.js</text>
+
+    <text x="28" y="168" fill="#306230">STATUS</text>
+    <text x="145" y="168" fill="#306230">::</text>
+    <text x="175" y="168" fill="#0f380f">[READY] Building AI agents &amp; retro games</text>
+  </g>
+
+  
+  <rect x="2" y="2" width="756" height="181" rx="4" fill="url(#lcd)" />
+</svg>
