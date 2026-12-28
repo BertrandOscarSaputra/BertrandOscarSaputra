@@ -36,13 +36,13 @@
 </div>
 
 <div align="center">
+  <img height="32" src="./assets/coin.gif" alt="coin" align="absmiddle" />
+  &nbsp;&nbsp;
   <a href="https://bertrandoscarsaputra.github.io/arcade-fighter/" target="_blank">
-    <img height="32" src="./assets/coin.gif" alt="coin" align="absmiddle" />
-    <img width="8" />
     <img src="https://img.shields.io/static/v1?message=PLAY+ARCADE+FIGHTER&logo=gamepad&label=INSERT+COIN&color=1a1b26&labelColor=7aa2f7&logoColor=7aa2f7&style=for-the-badge" height="38" alt="Play Arcade Fighter" align="absmiddle" />
-    <img width="8" />
-    <img height="32" src="./assets/coin.gif" alt="coin" align="absmiddle" />
   </a>
+  &nbsp;&nbsp;
+  <img height="32" src="./assets/coin.gif" alt="coin" align="absmiddle" />
 </div>
 
 <div align="right">
