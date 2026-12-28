@@ -35,26 +35,6 @@
   <img src="https://raw.githubusercontent.com/BertrandOscarSaputra/BertrandOscarSaputra/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
 </div>
 
-<details>
-  <summary><b>🎮 Click to fight the Profile Boss!</b></summary>
-  <br>
-  <div align="center">
-
-<!-- BOSS-START -->
-| **👾 Cyber-Frieza** *(K.O.s: 0)* | **⚔️ Challengers** |
-| :---: | :---: |
-| 🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 `100/100` | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 `100/100` |
-
-**Choose your move:**  
-[👊 Punch (12-18)](https://github.com/BertrandOscarSaputra/BertrandOscarSaputra/issues/new?title=boss%7Cpunch&body=Just+click+Submit+to+execute+your+move!) &nbsp;|&nbsp; [⚡ Hadouken (0 or 32)](https://github.com/BertrandOscarSaputra/BertrandOscarSaputra/issues/new?title=boss%7Chadouken&body=Just+click+Submit+to+execute+your+move!) &nbsp;|&nbsp; [🛡️ Block](https://github.com/BertrandOscarSaputra/BertrandOscarSaputra/issues/new?title=boss%7Cblock&body=Just+click+Submit+to+execute+your+move!) &nbsp;|&nbsp; [💚 Heal (+25)](https://github.com/BertrandOscarSaputra/BertrandOscarSaputra/issues/new?title=boss%7Cheal&body=Just+click+Submit+to+execute+your+move!)
-
-**Battle Log:**
-> A wild **Cyber-Frieza** appeared! Pick a move to start the fight.
-<!-- BOSS-END -->
-
-  </div>
-</details>
-
 <div align="right">
   <img height="45" src="./assets/border-bottom-right.gif" alt="bottom right border" />
 </div>
