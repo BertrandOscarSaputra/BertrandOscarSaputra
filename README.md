@@ -2,7 +2,7 @@
 
 ###
 
-[![BertrandOscarSaputra's GitHub Stats](https://www.githubstats.tech/api/card?username=BertrandOscarSaputra&theme=tokyo-night-storm&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1)](https://www.githubstats.tech)
+[![Bertrand's GitHub stats](https://github-stats-extended.vercel.app/api?username=BertrandOscarSaputra)](https://github.com/stats-organization/github-stats-extended)
 
 ###
 
