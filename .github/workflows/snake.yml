@@ -19,7 +19,7 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#0f380f&color_dots=#162416,#306230,#557d30,#8bac0f,#9bbc0f
 
       - name: push to output branch
         run: |
