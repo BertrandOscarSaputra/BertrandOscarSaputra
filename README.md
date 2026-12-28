@@ -3,27 +3,21 @@
 </div>
 
 <div align="center">
-  <h2>Hi 👋! My name is Bertrand and I'm an aspiring software engineer from Indonesia</h2>
-  <br>
-  <a href="https://github.com/stats-organization/github-stats-extended">
-    <img src="https://github-stats-extended.vercel.app/api?username=BertrandOscarSaputra&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Bertrand's GitHub stats" />
+  <!-- 1. TYPING SVG INTRO -->
+  <a href="https://github.com/BertrandOscarSaputra">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B!+I'm+Bertrand+from+Indonesia;AI+Engineering+%26+Agentic+Workflows;Building+high-performance+tools+in+Rust+%F0%9F%A6%80;Coding+%26+Robotics+Instructor+%F0%9F%A4%96" alt="Typing SVG" />
   </a>
   <br><br>
+  <!-- 3. SIDE-BY-SIDE STATS & TOP LANGUAGES CARDS -->
   <p align="center">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo" />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo" />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo" />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo" />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo" />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" height="30" alt="rust logo" />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo" />
-    <img width="30" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api?username=BertrandOscarSaputra&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Bertrand's GitHub stats" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BertrandOscarSaputra&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+  </p>
+  <br>
+  <!-- 2. SKILL ICONS + SOCIALS + GOKU (CENTERED) -->
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,tailwind,rust,python,unity,git&theme=dark" alt="Tech Stack" />
+    <img width="24" />
     <img height="120" src="./assets/goku.gif" alt="Goku GIF" align="absmiddle" />
   </p>
   <br>
