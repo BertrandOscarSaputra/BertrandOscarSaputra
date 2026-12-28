@@ -5,7 +5,7 @@
 <div align="center">
   <!-- 1. TYPING SVG INTRO -->
   <a href="https://github.com/BertrandOscarSaputra">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B!+I'm+Bertrand+from+Indonesia;AI+Engineering+%26+Agentic+Workflows;Building+high-performance+tools+in+Rust+%F0%9F%A6%80;Coding+%26+Robotics+Instructor+%F0%9F%A4%96" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B!+I'm+Bertrand+from+Indonesia;AI+Engineering+%26+Agentic+Workflows;Building+high-performance+tools+in+Rust+%F0%9F%A6%80;Aspiring+Software+Engineer" alt="Typing SVG" />
   </a>
   <br><br>
   <!-- 3. SIDE-BY-SIDE STATS & TOP LANGUAGES CARDS -->
