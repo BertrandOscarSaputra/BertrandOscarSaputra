@@ -14,13 +14,14 @@
     <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BertrandOscarSaputra&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
   </p>
   <br>
-  <!-- 2. SKILL ICONS + SOCIALS + GOKU (CENTERED) -->
+  <!-- 2. SKILL ICONS + GOKU (CENTERED) -->
   <p align="center">
     <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,tailwind,rust,python,unity,git&theme=dark" alt="Tech Stack" />
     <img width="24" />
     <img height="120" src="./assets/goku.gif" alt="Goku GIF" align="absmiddle" />
   </p>
   <br>
+  <!-- SOCIALS -->
   <p align="center">
     <a href="https://www.linkedin.com/in/bertrand-oscar-saputra-684557327" target="_blank">
       <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
@@ -29,6 +30,9 @@
       <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo" />
     </a>
   </p>
+  <br>
+  <!-- SNAKE CONTRIBUTION GRAPH -->
+  <img src="https://raw.githubusercontent.com/BertrandOscarSaputra/BertrandOscarSaputra/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
 </div>
 
 <div align="right">
@@ -37,4 +41,7 @@
 
 <div align="center">
   <img height="120" src="./assets/ken%26terry.gif" alt="Ken and Terry GIF" />
+  <br><br>
+  <!-- RETRO VISITOR COUNTER -->
+  <img src="https://komarev.com/ghpvc/?username=BertrandOscarSaputra&label=PLAYER+VISITS&color=7aa2f7&style=for-the-badge" alt="Profile views" />
 </div>
